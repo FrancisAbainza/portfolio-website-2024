@@ -1,0 +1,12 @@
+.button {
+  border: 1px solid white;
+  border-radius: 50vh;
+  padding: 0.625em 1.875em;
+  transition: background-color .1s ease-in-out, color .1s linear;
+  text-align: center;
+}
+
+.button:hover {
+  background-color: white;
+  color: black;
+}

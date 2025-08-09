@@ -1,0 +1,26 @@
+.resume {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  margin: 9.375em var(--space-s) 6.25em var(--space-s);
+  min-height: 100vh;
+  animation: moveDownReveal 1s ease-in-out forwards;
+}
+
+.resume > img {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 0 auto;
+}
+
+@keyframes moveDownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

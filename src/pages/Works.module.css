@@ -1,0 +1,39 @@
+.works {
+  margin: 9.375em var(--space-s) 6.25em var(--space-s);
+  animation: moveDownReveal 1s ease-in-out forwards;
+}
+
+.works > h1 {
+  text-align: center;
+}
+
+.works > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+  margin-top: var(--space-s);
+}
+
+@media only screen and (min-width: 768px) {
+  .works {
+    margin: 9.375em var(--space-m) 6.25em var(--space-m);
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .works {
+    width: 1200px;
+    margin: 9.375em auto 7.8125em auto;
+  }
+}
+
+@keyframes moveDownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

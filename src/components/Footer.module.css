@@ -1,0 +1,42 @@
+.footer {
+  background-color: black;
+  padding: var(--space-s);
+}
+
+.footer img  {
+  width: 3.125em;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+}
+
+.description {
+  display: flex;
+  align-items: center;
+}
+
+.links {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+@media only screen and (min-width: 768px) {
+  .footer {
+    padding: var(--space-m);
+  }
+
+  .wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .wrapper {
+    width: 1200px;
+    margin: auto;
+  }
+}

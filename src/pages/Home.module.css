@@ -1,0 +1,11 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 6.25em;
+}
+
+@media only screen and (min-width: 1300px) {
+  .home {
+    margin-bottom: 7.8125em;
+  }
+}

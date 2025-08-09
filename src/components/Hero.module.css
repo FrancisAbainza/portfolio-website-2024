@@ -1,0 +1,60 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-l);
+  margin: 7.25em var(--space-s);
+  animation: moveDownReveal 1s ease-in-out forwards;
+}
+
+.hero > div > a {
+  display: inline-block;
+  margin-top: var(--space-s);
+}
+
+.hero > img {
+  align-self: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+@media only screen and (min-width: 768px) {
+  .hero {
+    margin: 7.25em var(--space-m);
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 1200px;
+    margin: 7.25em auto auto auto;
+  }
+}
+
+@media only screen and (min-height: 1000px) and (max-width: 1300px) {
+  .hero {
+    justify-content: center;
+    margin-top: 0;
+    height: 100vh;
+  }
+}
+
+@media only screen and (min-height: 720px) and (min-width: 1300px) {
+  .hero {
+    margin-top: 0;
+    height: 100vh;
+  }
+}
+
+@keyframes moveDownReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

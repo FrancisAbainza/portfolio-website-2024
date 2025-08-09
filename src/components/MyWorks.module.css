@@ -1,0 +1,97 @@
+.works {
+  overflow: hidden;
+  margin-top: 15.625em;
+}
+
+.works > .description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  margin: 0 var(--space-s);
+  background-color: #1C1C1C;
+  border-radius: 16px;
+  padding: var(--space-s);
+  opacity: 0;
+}
+
+.works > .description > p {
+  text-align: center;
+}
+
+.slideshow {
+  opacity: 0;
+}
+
+.row {
+  display: flex;
+}
+
+.row > .animatedImages {
+  display: flex;
+  gap: var(--space-xs);
+  padding-right: var(--space-xs);
+  margin-top: var(--space-xs); 
+}
+
+.row > .animatedImages > img {
+  min-width: 300px;
+  max-width: 20vw;
+  border-radius: 16px;
+}
+
+.animateLeft {
+  animation: animateImgleft 30s linear 0s infinite normal;
+}
+
+.animateRight {
+  animation: animateImgRight 30s linear 0s infinite normal;
+}
+
+.visibleDesc {
+  animation: scaleReveal 1s ease-in-out forwards;
+}
+
+.visibleSlideshow {
+  animation: reveal 1s ease-in-out forwards;
+}
+
+@media only screen and (min-width: 768px) {
+  .works > .description {
+    margin: 0 var(--space-m);
+    padding: var(--space-m);
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .works > .description {
+    width: 1200px;
+    margin: auto;
+  }
+}
+
+@keyframes animateImgleft {
+  0% {transform: translateX(0);}
+  100% {transform: translateX(-100%);}
+}
+
+@keyframes animateImgRight {
+  0% {transform: translateX(-100%);}
+  100% {transform: translateX(0);}
+}
+
+@keyframes scaleReveal {
+  from {
+    transform: scale(.9, .9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1, 1);
+  }
+}
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+  }
+}

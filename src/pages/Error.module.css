@@ -1,0 +1,16 @@
+.error {
+  margin: 9.375em var(--space-s) var(--space-s);
+}
+
+@media only screen and (min-width: 768px) {
+  .error {
+    margin: 9.375em var(--space-m) var(--space-m);
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  .error {
+    margin: 9.375em auto auto;
+    width: 1200px;
+  }
+}

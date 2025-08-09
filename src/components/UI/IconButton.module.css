@@ -1,0 +1,10 @@
+.iconBtn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.iconBtn img {
+  display: block;
+  width: 3.125em;
+}
